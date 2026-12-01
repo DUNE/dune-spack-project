@@ -66,6 +66,10 @@ for the full walkthrough.
 
 Live and building on every push to `main`, with a build check on every PR.
 
+## Cross-Links
+
+[DUNE Spack Repo](https://github.com/DUNE/dune_spack/tree/spack-v1.0)
+
 ## Copyright and Licensing
 Copyright © 2026 FERMI NATIONAL ACCELERATOR LABORATORY for the benefit of the DUNE Collaboration.
 
